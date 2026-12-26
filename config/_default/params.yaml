@@ -14,8 +14,8 @@ marketing:
     site_type: Person
     local_business_type: ''
     org_name: ''
-    description: 'The highly-customizable Hugo Academic theme powered by Hugo Blox Builder. Easily create your personal academic website.'
-    twitter: 'GetResearchDev'
+    description: 'Emily Jin is a PhD student in Computer Science at the University of Oxford working on machine learning and graph representation learning.'
+    twitter: ''
   analytics:
     google_analytics: ''
     baidu_tongji: ''
@@ -23,7 +23,7 @@ marketing:
     fathom: ''
     pirsch: ''
   verification:
-    google: ''
+    google: '2parIQMUcd9Sn2RofJSuaT2HJNlnKdbL3Yv4KBj_9ZA'
     baidu: ''
 
 # Site header
